@@ -1,0 +1,5 @@
+[[redirects]]
+
+from = "https://ringeal007.netlify.app/*"
+to = "https://ringeal007.me/:splat"
+force = true
